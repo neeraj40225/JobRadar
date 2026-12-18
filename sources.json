@@ -1,0 +1,35 @@
+{
+  "lookback_hours": 48,
+  "providers": {
+    "ashby": [
+      "prosus",
+      "bolna",
+      "metaforms",
+      "lyric",
+      "beyondsoft",
+      "certa",
+      "kantiv",
+      "bjakcareer",
+      "gradera",
+      "demandbase",
+      "sciencelogic",
+      "valerie-group",
+      "spector-ai",
+      "cerebras",
+      "uptimeai",
+      "saturnlabs",
+      "refoldai",
+      "korza"
+    ],
+    "lever": [
+      "aeratechnology",
+      "lingarogroup",
+      "netomi",
+      "brillio-2",
+      "100ms",
+      "tryjeeves",
+      "acceldata"
+    ],
+    "greenhouse": []
+  }
+}
