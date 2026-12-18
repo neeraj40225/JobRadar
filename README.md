@@ -2,6 +2,8 @@
 
 A personal job-search cockpit and application tracker.
 
+Resume matching stays disabled until the user supplies their final CV.
+
 ## Deploy
 This site is published from the repository root with GitHub Pages using the workflow in `.github/workflows/pages.yml`.
 
