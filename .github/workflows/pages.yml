@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - 'index.html'
+      - 'jobs.json'
       - 'README.md'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
