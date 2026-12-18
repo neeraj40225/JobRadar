@@ -1,20 +1,40 @@
 # JobRadar
 
-A personal job-search cockpit and application tracker.
+A personal job-discovery dashboard and application tracker.
 
-Resume matching stays disabled until the user supplies their final CV.
+## Automatic job collection
 
-## Deploy
-This site is published from the repository root with GitHub Pages using the workflow in `.github/workflows/pages.yml`.
+JobRadar fetches public job postings from official applicant-tracking-system (ATS) feeds used by employers. Current provider adapters:
+- Ashby public job-posting API
+- Lever public postings API
+- Greenhouse public Job Board API (add board tokens to `sources.json`)
 
-## Current features
-- Search and filter jobs by keyword, role family, employment type, location and recency.
-- Track jobs through Shortlisted, Applied, Interview, Rejected and Selected.
-- Manually save opportunities with the rule that full-time roles must have fixed base above ₹15 LPA; internships have no stipend floor.
-- Store job entries in the browser's local storage.
+The source registry is `sources.json`. It currently includes a starter set of company boards on Ashby and Lever. Unsupported career platforms (for example, some Workday-based sites) are not automatically crawled by this first version.
 
-## Not yet connected
-This is a static frontend. It does not fetch live jobs, crawl company career pages, calculate CV match percentages, or sync records across devices. Those capabilities need a backend, a data source and secure user authentication.
+A GitHub Actions workflow runs every six hours and can also be started manually:
+- Workflow: `.github/workflows/scrape-jobs.yml`
+- Scraper: `scripts/scrape_jobs.py`
+- Generated feed: `jobs.json`
 
-## Privacy
-Do not place your CV or personal information in this public repository. Job entries are stored in each visitor's own browser and are not uploaded to GitHub.
+The website reads `jobs.json` and refreshes its feed when opened and every five minutes while open. A newly generated `jobs.json` triggers a GitHub Pages redeployment.
+
+## Matching rules
+
+- Job families: Data Analyst, Data Scientist, AI/ML Engineer, GenAI/LLM/RAG, Applied AI Engineer and Applied Scientist.
+- Includes full-time roles and internships.
+- India roles and worldwide remote roles.
+- Looks back over the most recent 48 hours.
+- Filters explicit experience requirements above one year and senior/lead titles. Roles with unclear experience are retained but labelled for manual checking.
+- No salary filter.
+- Resume matching remains disabled until the user provides their final CV.
+
+These are heuristic filters, not a guarantee that every listing meets a candidate's exact eligibility. Check each original employer posting before applying.
+
+## Application tracking and privacy
+
+Shortlisted / Applied / Interview / Rejected / Selected statuses and manually added entries are stored in the visitor's browser using local storage. They are not synced across devices. The public repository contains no resume or personal applicant information.
+
+## Public links
+
+- Website: https://neeraj40225.github.io/JobRadar/
+- Repository: https://github.com/neeraj40225/JobRadar
