@@ -83,12 +83,19 @@ def parse_date(value: Any) -> datetime | None:
 def classify(title: str, description: str, employment: str) -> tuple[str | None, str]:
     title_text = title.strip()
     search = f"{title_text} {description[:12000]}"
-    is_intern = bool(INTERN_TERMS.search(title_text)) or "intern" in employment.lower()
+    is_intern = bool(INTERN_TERMS.search(title_text)) or "intern" in (employment or "").lower()
     role_family = None
     for family, pattern in ROLE_PATTERNS:
         if pattern.search(title_text):
             role_family = family
             break
+    if is_intern and not role_family:
+        if re.search(r"\b(ml|machine learning|deep learning|computer vision)\b", title_text, re.I):
+            role_family = "AI / ML Engineer"
+        elif re.search(r"\b(genai|gen ai|llm|rag|applied ai)\b", title_text, re.I):
+            role_family = "GenAI / LLM / RAG"
+        elif re.search(r"\b(data|analytics|bi)\b", title_text, re.I):
+            role_family = "Data Scientist"
     if not role_family:
         # Internship titles can be broad; use job text only after the title says
         # that it is a relevant data/AI internship.
@@ -193,14 +200,15 @@ def fetch_ashby(board: str) -> tuple[list[dict[str, Any]], str]:
     for item in data.get("jobs", []):
         if item.get("isListed") is False:
             continue
-        address = item.get("address", {}).get("postalAddress", {}) or {}
+        address = item.get("address") or {}
+        address = address.get("postalAddress") or {}
         location = item.get("location") or ", ".join(filter(None, [
             address.get("addressLocality"), address.get("addressRegion"), address.get("addressCountry")
         ]))
         secondary = item.get("secondaryLocations") or []
         if secondary:
             location = str(location) + " " + " ".join(x.get("location", "") for x in secondary)
-        workplace = item.get("workplaceType", "")
+        workplace = item.get("workplaceType") or ""
         normalized = normalize_job(
             "ashby", board, board.replace("-", " ").title(), item.get("title", ""),
             location, item.get("publishedAt"), item.get("jobUrl", ""), item.get("applyUrl", ""),
@@ -231,10 +239,10 @@ def fetch_lever(board: str) -> tuple[list[dict[str, Any]], str]:
             ])
             normalized = normalize_job(
                 "lever", board, board.replace("-", " ").title(), item.get("text", ""),
-                str(location), item.get("createdAt"), item.get("hostedUrl", ""),
+                str(location), item.get("createdAt") or item.get("publishedAt") or item.get("updatedAt") or item.get("created_at"), item.get("hostedUrl", ""),
                 item.get("applyUrl", ""), desc, categories.get("commitment", ""),
-                item.get("workplaceType", ""),
-                item.get("workplaceType", "").lower() == "remote"
+                item.get("workplaceType") or "",
+                (item.get("workplaceType") or "").lower() == "remote"
             )
             if normalized:
                 found.append(normalized)
