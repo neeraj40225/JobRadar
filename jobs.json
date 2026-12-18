@@ -1,0 +1,10 @@
+{
+  "updated_at": null,
+  "lookback_hours": 48,
+  "total_jobs": 0,
+  "source_count": 0,
+  "successful_sources": 0,
+  "failed_sources": 0,
+  "source_status": [],
+  "jobs": []
+}
