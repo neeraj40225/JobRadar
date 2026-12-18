@@ -25,6 +25,8 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Sync latest repository changes
+        run: git pull --rebase origin main
       - name: Fetch public ATS feeds
         run: python scripts/scrape_jobs.py --sources sources.json --output jobs.json
       - name: Commit refreshed feed
