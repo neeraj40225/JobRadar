@@ -8,6 +8,9 @@ on:
       - 'README.md'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
+  workflow_run:
+    workflows: ["Refresh official job feeds"]
+    types: [completed]
 permissions:
   contents: read
   actions: read
@@ -18,9 +21,10 @@ concurrency:
   cancel-in-progress: true
 jobs:
   deploy:
+    if: \${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: \${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
