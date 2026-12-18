@@ -1,10 +1,203 @@
 {
-  "updated_at": null,
+  "updated_at": "2026-12-18T14:41:06.466588+00:00",
   "lookback_hours": 48,
   "total_jobs": 0,
-  "source_count": 0,
-  "successful_sources": 0,
+  "source_count": 32,
+  "successful_sources": 32,
   "failed_sources": 0,
-  "source_status": [],
+  "source_status": [
+    {
+      "provider": "ashby",
+      "board": "prosus",
+      "status": "ok",
+      "detail": "10 published records checked"
+    },
+    {
+      "provider": "ashby",
+      "board": "bolna",
+      "status": "ok",
+      "detail": "11 published records checked"
+    },
+    {
+      "provider": "ashby",
+      "board": "metaforms",
+      "status": "ok",
+      "detail": "3 published records checked"
+    },
+    {
+      "provider": "ashby",
+      "board": "lyric",
+      "status": "ok",
+      "detail": "19 published records checked"
+    },
+    {
+      "provider": "ashby",
+      "board": "beyondsoft",
+      "status": "ok",
+      "detail": "24 published records checked"
+    },
+    {
+      "provider": "ashby",
+      "board": "certa",
+      "status": "ok",
+      "detail": "12 published records checked"
+    },
+    {
+      "provider": "ashby",
+      "board": "kantiv",
+      "status": "ok",
+      "detail": "3 published records checked"
+    },
+    {
+      "provider": "ashby",
+      "board": "bjakcareer",
+      "status": "ok",
+      "detail": "1542 published records checked"
+    },
+    {
+      "provider": "ashby",
+      "board": "gradera",
+      "status": "ok",
+      "detail": "4 published records checked"
+    },
+    {
+      "provider": "ashby",
+      "board": "demandbase",
+      "status": "ok",
+      "detail": "11 published records checked"
+    },
+    {
+      "provider": "ashby",
+      "board": "sciencelogic",
+      "status": "ok",
+      "detail": "0 published records checked"
+    },
+    {
+      "provider": "ashby",
+      "board": "valerie-group",
+      "status": "ok",
+      "detail": "0 published records checked"
+    },
+    {
+      "provider": "ashby",
+      "board": "spector-ai",
+      "status": "ok",
+      "detail": "7 published records checked"
+    },
+    {
+      "provider": "ashby",
+      "board": "cerebras",
+      "status": "ok",
+      "detail": "113 published records checked"
+    },
+    {
+      "provider": "ashby",
+      "board": "uptimeai",
+      "status": "ok",
+      "detail": "29 published records checked"
+    },
+    {
+      "provider": "ashby",
+      "board": "saturnlabs",
+      "status": "ok",
+      "detail": "4 published records checked"
+    },
+    {
+      "provider": "ashby",
+      "board": "refoldai",
+      "status": "ok",
+      "detail": "12 published records checked"
+    },
+    {
+      "provider": "ashby",
+      "board": "korza",
+      "status": "ok",
+      "detail": "4 published records checked"
+    },
+    {
+      "provider": "ashby",
+      "board": "openai",
+      "status": "ok",
+      "detail": "896 published records checked"
+    },
+    {
+      "provider": "ashby",
+      "board": "ramp",
+      "status": "ok",
+      "detail": "183 published records checked"
+    },
+    {
+      "provider": "lever",
+      "board": "aeratechnology",
+      "status": "ok",
+      "detail": "0 matching recent roles"
+    },
+    {
+      "provider": "lever",
+      "board": "lingarogroup",
+      "status": "ok",
+      "detail": "0 matching recent roles"
+    },
+    {
+      "provider": "lever",
+      "board": "netomi",
+      "status": "ok",
+      "detail": "0 matching recent roles"
+    },
+    {
+      "provider": "lever",
+      "board": "brillio-2",
+      "status": "ok",
+      "detail": "0 matching recent roles"
+    },
+    {
+      "provider": "lever",
+      "board": "100ms",
+      "status": "ok",
+      "detail": "0 matching recent roles"
+    },
+    {
+      "provider": "lever",
+      "board": "tryjeeves",
+      "status": "ok",
+      "detail": "0 matching recent roles"
+    },
+    {
+      "provider": "lever",
+      "board": "acceldata",
+      "status": "ok",
+      "detail": "0 matching recent roles"
+    },
+    {
+      "provider": "greenhouse",
+      "board": "anthropic",
+      "status": "ok",
+      "detail": "718 published records checked"
+    },
+    {
+      "provider": "greenhouse",
+      "board": "asana",
+      "status": "ok",
+      "detail": "116 published records checked"
+    },
+    {
+      "provider": "greenhouse",
+      "board": "figma",
+      "status": "ok",
+      "detail": "156 published records checked"
+    },
+    {
+      "provider": "greenhouse",
+      "board": "scaleai",
+      "status": "ok",
+      "detail": "153 published records checked"
+    },
+    {
+      "provider": "greenhouse",
+      "board": "stripe",
+      "status": "ok",
+      "detail": "740 published records checked"
+    }
+  ],
   "jobs": []
 }
