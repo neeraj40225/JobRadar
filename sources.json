@@ -1,5 +1,5 @@
 {
-  "lookback_hours": 48,
+  "lookback_hours": 168,
   "providers": {
     "ashby": [
       "prosus",
