@@ -19,7 +19,9 @@
       "uptimeai",
       "saturnlabs",
       "refoldai",
-      "korza"
+      "korza",
+      "openai",
+      "ramp"
     ],
     "lever": [
       "aeratechnology",
@@ -30,6 +32,12 @@
       "tryjeeves",
       "acceldata"
     ],
-    "greenhouse": []
+    "greenhouse": [
+      "anthropic",
+      "asana",
+      "figma",
+      "scaleai",
+      "stripe"
+    ]
   }
 }
