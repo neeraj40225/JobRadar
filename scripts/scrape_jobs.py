@@ -274,13 +274,15 @@ def load_previous(path: Path) -> list[dict[str, Any]]:
         return []
 
 def main() -> int:
+    global LOOKBACK_HOURS
     parser = argparse.ArgumentParser()
     parser.add_argument("--sources", default=str(ROOT / "sources.json"))
     parser.add_argument("--output", default=str(ROOT / "jobs.json"))
     args = parser.parse_args()
     config = json.loads(Path(args.sources).read_text(encoding="utf-8"))
     output = Path(args.output)
-    lookback = int(config.get("lookback_hours", 48))
+    lookback = int(config.get("lookback_hours", 168))
+    LOOKBACK_HOURS = lookback
     jobs: dict[str, dict[str, Any]] = {}
     source_status: list[dict[str, str]] = []
     errors = 0
