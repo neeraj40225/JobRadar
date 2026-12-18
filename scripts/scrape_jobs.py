@@ -19,6 +19,7 @@ ROOT = Path(__file__).resolve().parents[1]
 USER_AGENT = "JobRadar/1.0 (+https://github.com/neeraj40225/JobRadar)"
 MAX_PAGES = 10
 PAGE_SIZE = 100
+LOOKBACK_HOURS = 168
 
 ROLE_PATTERNS = [
     ("GenAI / LLM / RAG", re.compile(r"\b(gen\s*ai|generative ai|llm|large language model|rag engineer|retrieval[- ]augmented|agentic ai|ai agent)\b", re.I)),
@@ -166,7 +167,7 @@ def normalize_job(provider: str, board: str, company: str, title: str, location:
         return None
     now = datetime.now(timezone.utc)
     age = now - posted_dt
-    lookback = timedelta(hours=48)
+    lookback = timedelta(hours=LOOKBACK_HOURS)
     if age < timedelta(minutes=-5) or age > lookback:
         return None
     official = canonical_url(url or apply_url)
