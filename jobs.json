@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T23:24:40.984858+00:00",
+  "updated_at": "2026-12-30T05:57:14.685323+00:00",
   "lookback_hours": 168,
   "total_jobs": 1,
   "source_count": 32,
@@ -124,7 +124,7 @@
       "provider": "ashby",
       "board": "ramp",
       "status": "ok",
-      "detail": "178 published records checked"
+      "detail": "176 published records checked"
     },
     {
       "provider": "lever",
@@ -172,7 +172,7 @@
       "provider": "greenhouse",
       "board": "anthropic",
       "status": "ok",
-      "detail": "737 published records checked"
+      "detail": "735 published records checked"
     },
     {
       "provider": "greenhouse",
@@ -212,13 +212,13 @@
       "experience_label": "Experience requirement not explicit",
       "posted_at": "2026-12-24T00:47:24+00:00",
       "posted_label": "24 Dec 2026 00:47 UTC",
-      "hours_ago": 142.6,
+      "hours_ago": 149.2,
       "official_url": "https://job-boards.greenhouse.io/anthropic/jobs/5198108008",
       "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5198108008",
       "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role The RL Velocity team owns the efficiency and reliability of our RL Science stack - the infrastructure, tooling, and systems that let researchers iterate quickly on training runs. As a Research Engineer on the team, you'll build and improve the core platform that underpins how we do RL at Anthropic, removing bottlenecks that slow down research and making it easier for the broader org to ship better models faster. This is high-leverage work: small improvements to velocity compound across every researcher and every run. Responsibilities Build and improve the RL training infrastructure that researchers depend on day-to-day Identify and remove bottlenecks across the RL stack: debugging, profiling, and rearchitecting where needed Partner closely with researchers and with adjacent engineering teams (inference, sandboxing, and many more) to understand pain points and ship tooling that makes them faster Own the reliability and performance of research runs end-to-end Contribute to design decisions that shape how Anthropic does RL at scale You may be a good fit if you Have strong software engineering fundamentals and a track record of building performant, reliable systems Have worked on ML infrastructure, distributed systems, or research tooling Care about enabling other people's work and find leverage through platforms rather than individual experiments Are comfortable operating across the stack, from low-level performance work to RL algorithms Have a bias toward shipping and iterating quickly, with a mix of high agency and low ego Strong candidates may also have Experience with large-scale distributed training (RL, pre-training, or post-training) Familiarity with JAX, PyTorch, or similar ML frameworks A track record of operating at the edge of research and infra in a fast-moving environment Deadline to apply: None. Applications will be reviewed on a rolling basis. The annual compensation range for this role is listed below.&nbsp; For sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role. Annual Salary: $500,000 &mdash; $850,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience Required field of study:&nbsp; A field relevant to the role as demonstrated through coursework, training, or professional experience Minimum years of experience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices. Visa sponsorship: &nbsp;We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this. For roles performing work in California: We will consider for employment all qualified applicants, including those with arrest or conviction records or criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the San Francisco Fair Chance Ordinance, the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act. We encourage you to apply even if you do not believe you meet every single qualification. Not all strong candidates will meet every single qualification as listed.&nbsp; Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team. Your safety matters to us. To protect yourself from potential scams, remember that Anthropic recruiters only contact you from&nbsp;@anthropic.com&nbsp;email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsur",
       "source_provider": "greenhouse",
       "source_board": "anthropic",
-      "source_checked_at": "2026-12-29T23:24:39.828743+00:00"
+      "source_checked_at": "2026-12-30T05:57:13.800837+00:00"
     }
   ]
 }
