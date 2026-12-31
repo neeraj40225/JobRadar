@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T05:58:39.013633+00:00",
+  "updated_at": "2026-12-31T14:16:31.520083+00:00",
   "lookback_hours": 168,
   "total_jobs": 0,
   "source_count": 32,
@@ -178,7 +178,7 @@
       "provider": "greenhouse",
       "board": "asana",
       "status": "ok",
-      "detail": "117 published records checked"
+      "detail": "116 published records checked"
     },
     {
       "provider": "greenhouse",
