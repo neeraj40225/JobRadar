@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T19:43:45.602013+00:00",
+  "updated_at": "2027-01-02T05:49:44.646793+00:00",
   "lookback_hours": 168,
   "total_jobs": 0,
   "source_count": 32,
@@ -172,7 +172,7 @@
       "provider": "greenhouse",
       "board": "anthropic",
       "status": "ok",
-      "detail": "736 published records checked"
+      "detail": "737 published records checked"
     },
     {
       "provider": "greenhouse",
@@ -196,7 +196,7 @@
       "provider": "greenhouse",
       "board": "stripe",
       "status": "ok",
-      "detail": "717 published records checked"
+      "detail": "716 published records checked"
     }
   ],
   "jobs": []
